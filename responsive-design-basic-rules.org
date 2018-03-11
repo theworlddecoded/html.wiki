@@ -1,4 +1,4 @@
-*** redimensionare 1:1 pt desktop si alte device-uri
+*** resize 1:1 desktop <=> phone/tablet
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 *** responsive img
